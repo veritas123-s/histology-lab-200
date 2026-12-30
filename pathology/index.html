@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta name="referrer" content="no-referrer"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>病理形态学 · 读片自测</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="wrap bar"><div class="brand"><svg viewBox="0 0 40 40" width="40" height="40" fill="none" stroke="white" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="0" width="40" height="40" rx="11" fill="#14645f" stroke="none"/><path d="M10 32H30M14 32L17 28M20 28A10 10 0 0 0 28 12M10 24H22M13 18L19 7L25 10L19 21ZM15 21L16 20M22 7L23 5"/></svg><div><h1>病理形态学</h1><small>临床五年制　/　读片自测</small></div></div>
+<nav id="tabs"></nav><button class="primary" id="sim">限时模拟</button></div></header>
+<main class="wrap">
+<div id="filters" class="bar">
+<select id="group" aria-label="题组"></select><select id="chapter" aria-label="章节"></select><select id="spec" aria-label="标本类型"><option value="">全部标本</option><option>切片</option><option>大体</option><option>联合</option></select>
+<span class="spacer"></span><select id="mode" aria-label="作答方式"><option value="c">优先选择</option><option value="f">优先填空</option></select><button id="rnd">随机排序</button>
+</div>
+<div id="banner" class="bar" hidden></div>
+<section class="board" id="question"></section>
+<div id="paging" class="bar"></div>
+<details id="sheet"><summary id="stat"></summary><div id="numbers"></div></details>
+<footer class="bar"><span id="amount"></span><span class="spacer"></span><button id="help">题库说明</button><button id="download">导出记录</button><button id="load">导入记录</button><input type="file" id="upload" accept=".json" hidden></footer>
+</main>
+<dialog id="modal"></dialog>
+<dialog id="zoom"><div class="bar"><strong id="zoomtitle"></strong><span class="spacer"></span><button id="minus">缩小</button><button id="plus">放大</button><button id="fit">复位</button><button id="closeZoom">关闭</button></div><div id="pan"></div></dialog>
+<div role="status" id="toast" hidden></div>
+<script src="bank.js"></script><script src="grade.js"></script><script src="app.js"></script></body></html>
