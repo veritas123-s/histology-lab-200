@@ -1,5 +1,5 @@
 'use strict';
-const el=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),abc=i=>'ABCDEFGH'[i],url=id=>typeof files==='undefined'?'https://linwu-pathology-lab-53f2.civilleaf.chatgpt.site/p/'+id+'.webp':files[id];
+const el=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),abc=i=>'ABCDEFGH'[i],url=id=>typeof files==='undefined'?'p/'+id+'.webp':files[id];
 const groups={test:'测试复习题',fresh:'新版实验课件',guide:'大纲图谱',mark:'字母指认',pair:'大体与切片配对',desc:'诊断与描述',slides:'课件与实验记录',book:'教材与笔记',plus:'专题补充',core:'基础与重点',all:'全部题目'};
 const chapters=['全部章节','适应与损伤','损伤的修复','局部血液循环障碍','炎症','肿瘤','传染病与寄生虫病'];
 const KEY='sjtu_morph_path_2026_3', byKey=Object.fromEntries(db.q.map(q=>[q.k,q]));
